@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOISE</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- BG PARALLAX -->
+  <div class="bg-parallax" aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="header">
+      <img src="assets/nois.png" alt="NOISE" class="noise-title" />
+
+      <div class="status">
+        <div class="status-line"><span class="sr-only">Bateria:</span> 99%</div>
+        <div class="status-line">VIBE: 0:20</div>
+        <div class="status-line">CURRENT DROP: “CYBER: PUNK RENEGADE”</div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="left">
+        <div class="carousel">
+          <button class="carousel-btn prev" aria-label="Imagem anterior">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+
+          <img src="assets/noise.png" alt="Noise" class="noise-img active" />
+          <img src="assets/noise2.png" alt="Noise 2" class="noise-img" />
+          <img src="assets/noise3.png" alt="Noise 3" class="noise-img" />
+
+          <button class="carousel-btn next" aria-label="Próxima imagem">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="right">
+        <nav class="menu" role="navigation" aria-label="Menu principal">
+          <button type="button" class="btn green">
+            <i class="fas fa-gamepad icon" aria-hidden="true"></i>
+            PERFIL JOGADOR
+          </button>
+
+          <button type="button" class="btn pink">
+            <i class="fas fa-gear icon" aria-hidden="true"></i>
+            CONFIGURAÇÕES
+          </button>
+
+          <button type="button" class="btn dark">
+            <i class="fas fa-cart-shopping icon" aria-hidden="true"></i>
+            NOISE SHOP
+          </button>
+
+          <button type="button" class="btn dark playlist">
+            <i class="fas fa-music icon" aria-hidden="true"></i>
+            PLAYLIST NOISE
+          </button>
+
+          <button type="button" class="btn dark">
+            <i class="fas fa-skull icon" aria-hidden="true"></i>
+            TAREFAS / MISSÕES
+          </button>
+
+          <button type="button" class="btn dark">
+            <i class="fas fa-comment icon" aria-hidden="true"></i>
+            CRÉDITOS
+          </button>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <img src="assets/logo.png" alt="Logo NOISE" class="logo-img" />
+    </footer>
+  </div>
+
+  <!-- Player de música YouTube invisível -->
+  <iframe id="yt-player" width="0" height="0" src="https://www.youtube.com/embed/ulj5UJ5GHvE?list=PLunAs_VfWjqd5ecV2_HCoHsSrg_oUL0V8&autoplay=1&loop=1&playlist=ulj5UJ5GHvE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+  <script src="script.js"></script>
+</body>
+</html>
